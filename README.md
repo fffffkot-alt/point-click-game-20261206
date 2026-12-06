@@ -43,3 +43,6 @@ opens one of the four screenshot scenes.
   `game/`, `screenshots/` and `dossier.json` to `$MAKEFUN_OUTPUT_DIR`)
 - `vendor/makefun-game.ts` — the kit's dossier library, unchanged
 - `serve.ts` — a tiny static server for local play-testing
+
+
+Built for the make.fun point-and-click game bounty.
